@@ -1,0 +1,94 @@
+/* recipe-detail.component.css */
+
+/* Main container */
+.recipe-detail-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 25px;
+  background: linear-gradient(145deg, #ffffff, #f7f7f9);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Recipe image */
+.recipe-detail-container img:first-child {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Recipe title */
+.recipe-detail-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  border-bottom: 2px solid #ff7f50; /* coral accent */
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Description text */
+.recipe-detail-container p {
+  font-size: 1.05rem;
+  margin: 8px 0;
+  color: #555;
+}
+
+/* Ingredients list */
+.recipe-detail-container ul {
+  padding-left: 25px;
+  margin-bottom: 20px;
+}
+
+.recipe-detail-container li {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  color: #444;
+  position: relative;
+}
+
+/* Add bullet icon */
+.recipe-detail-container li::before {
+  content: '🍴';
+  position: absolute;
+  left: -25px;
+}
+
+/* Recipe instructions block */
+.recipe-detail-container pre {
+  background: #fffaf0;
+  border-left: 5px solid #ff7f50;
+  padding: 15px;
+  border-radius: 10px;
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  color: #333;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  box-shadow: 0 4px 10px rgba(255, 127, 80, 0.1);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .recipe-detail-container {
+    padding: 15px;
+  }
+
+  .recipe-detail-container h2 {
+    font-size: 1.6rem;
+  }
+
+  .recipe-detail-container pre {
+    font-size: 0.95rem;
+  }
+}

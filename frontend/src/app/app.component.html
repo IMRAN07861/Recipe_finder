@@ -1,0 +1,14 @@
+<div class="app-container">
+  <header>
+    <h1>{{ title }}</h1>
+    <nav class="navbar">
+  <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+  <a routerLink="/recipes" routerLinkActive="active">All Recipes</a>
+  <a routerLink="/ingredients" routerLinkActive="active">Ingredient Suggestion</a>
+</nav>
+  </header>
+
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+</div>

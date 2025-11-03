@@ -1,0 +1,69 @@
+/* Recipe Grid Layout */
+.recipe-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  padding: 30px 10px;
+  background: linear-gradient(135deg, #fffaf0, #fff);
+}
+
+/* Recipe Card Design */
+.recipe-card {
+  width: 240px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: none;
+}
+
+/* Hover animation */
+.recipe-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 20px rgba(255, 127, 80, 0.3);
+}
+
+/* Recipe Image */
+.recipe-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-bottom: 3px solid #ff7f50; /* coral accent */
+}
+
+/* Recipe Title */
+.recipe-card h3 {
+  margin: 12px 0 6px 0;
+  font-size: 1.1rem;
+  color: #222;
+  font-weight: 600;
+}
+
+/* Description or Tags */
+.recipe-card p {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  padding: 0 10px;
+  line-height: 1.4;
+}
+
+/* Optional subtle hover highlight */
+.recipe-card:hover h3 {
+  color: #ff7f50;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .recipe-card {
+    width: 90%;
+  }
+
+  .recipe-grid {
+    gap: 15px;
+  }
+}

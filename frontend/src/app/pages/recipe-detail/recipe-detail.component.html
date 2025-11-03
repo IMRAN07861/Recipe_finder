@@ -1,0 +1,20 @@
+<div class="recipe-detail-container" *ngIf="recipe as r">
+    <img 
+  [src]="recipe.imageUrl.startsWith('http') ? recipe.imageUrl : 'http://localhost:8080/images/' + recipe.imageUrl" 
+  alt="{{ recipe.name }}"
+>
+
+    <h2>{{ r.name }}</h2>
+    <p><strong>Prep Time:</strong> {{ r.prepTime }} mins</p>
+    <p><strong>Category:</strong> {{ r.category }}</p>
+
+    <h3>Ingredients</h3>
+    <ul>
+        <li *ngFor="let ing of r.ingredients">
+            {{ ing.name }} - {{ ing.quantity }}
+        </li>
+    </ul>
+
+    <h3>Steps</h3>
+    <pre>{{ r.steps }}</pre>
+</div>

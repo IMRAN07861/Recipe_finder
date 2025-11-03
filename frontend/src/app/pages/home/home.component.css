@@ -1,0 +1,131 @@
+/* home-page.component.css */
+
+/* ===== Main Container ===== */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f, #ff9a9e);
+  background-size: 300% 300%;
+  animation: gradientMove 8s ease infinite;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* ===== Page Heading ===== */
+.home-container h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #4a148c;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.15);
+  animation: fadeInDown 1s ease forwards;
+}
+
+/* ===== Optional Subtitle ===== */
+.home-container p {
+  font-size: 1.1rem;
+  color: #5a5a5a;
+  max-width: 600px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  animation: fadeIn 1.3s ease forwards;
+}
+
+/* ===== Category Buttons Section ===== */
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  animation: fadeInUp 1.4s ease forwards;
+}
+
+/* ===== Stylish Buttons ===== */
+.category-buttons button {
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  color: #fff;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 6px 15px rgba(238, 9, 121, 0.3);
+}
+
+.category-buttons button:hover {
+  transform: translateY(-4px) scale(1.05);
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  box-shadow: 0 8px 20px rgba(221, 36, 118, 0.4);
+}
+
+.category-buttons button:active {
+  transform: scale(0.95);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Background gradient movement */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .home-container h1 {
+    font-size: 2.2rem;
+  }
+
+  .category-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .category-buttons button {
+    width: 80%;
+  }
+}
